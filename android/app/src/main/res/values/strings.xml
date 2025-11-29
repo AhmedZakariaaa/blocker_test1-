@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">This accessibility service helps monitor app usage and provides app blocking functionality.</string>
+</resources>
